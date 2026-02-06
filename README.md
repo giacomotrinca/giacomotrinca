@@ -63,7 +63,7 @@ For code and datasets, explore the project folders in this repository.
 <summary>Expand for details</summary>
 
 - **PhD Student (Sapienza University of Rome)** — vehicle routing & large-scale stochastic optimization (2024–present)
-- **Research Fellow (CNR - Nanotec)** — applied research (2022–2023)
+- **Research Fellow (CNR - Nanotec)** — HPC SysAdmin (2022–2023)
 - **Master Degree (Sapienza University of Rome)** — 2022
 - **Bachelor Degree (Sapienza University of Rome)** — 2017
 
