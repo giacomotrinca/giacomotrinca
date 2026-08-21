@@ -36,6 +36,8 @@
 
 I'm a PhD researcher at Sapienza University of Rome, working on vehicle routing under uncertainty and large-scale stochastic optimization. My background is in computational physics: Monte Carlo simulations, molecular dynamics, and code that runs on HPC clusters.
 
+Recent work includes large-scale 2+4 p-spin simulations with parallel tempering on GPU.
+
 I enjoy writing scientific software that is **readable**, **reproducible**, and **fast** — in that order. I believe good code is code that someone else (or me in six months) can pick up without cursing.
 
 When I'm not optimizing routes or debugging segfaults in Fortran, you'll find me:
@@ -45,16 +47,20 @@ When I'm not optimizing routes or debugging segfaults in Fortran, you'll find me
 
 ---
 
+## How I Work
+
+I take real-world problems → model their dynamics → write code that solves those dynamics.  
+Toolkit: molecular dynamics, gradient descent (all variants), parallel tempering, simulated annealing, Monte Carlo, custom HPC pipelines in C/C++/CUDA and Python.
+
+---
+
 ## Main Projects
 
 | Project | Description | Tech |
 |---------|-------------|------|
 | [HPC](https://github.com/giacomotrinca/HPC) | Teaching material and basics for HPC cluster management / Linux sysadmin | Bash, Linux, Slurm |
-| [hyprdots](https://github.com/giacomotrinca/hyprdots) | Hyprland + Waybar config — my desktop, documented | Hyprland, Waybar, bash |
 | [Waybar-Config](https://github.com/giacomotrinca/Waybar-Config) | Standalone, modular Waybar configuration | JSONC, CSS, bash |
 | [plotSyde](https://github.com/giacomotrinca/plotSyde) | Plotting tool for scientific data, publication-focused | Python, matplotlib |
-| [SMRandomTetrads](https://github.com/giacomotrinca/SMRandomTetrads) | Random tetrad sampling for statistical analysis | C++, Python |
-| [forcepoint](https://github.com/giacomotrinca/forcepoint) | Force-directed / physics-inspired simulations | C++, Python |
 | [RPGSheetGenerator](https://github.com/giacomotrinca/RPGSheetGenerator) | RPG character sheet generator — D&D side project | Python, LaTeX |
 | [MagicDatabase](https://github.com/giacomotrinca/MagicDatabase) | Magic: The Gathering card database with search | Python, SQLite |
 
@@ -68,13 +74,39 @@ Other experiments and smaller repos in the [profile folders](https://github.com/
 C, C++, Python, Fortran — what I use every day for research and simulations
 
 **HPC & Tooling**  
-MPI, OpenMP, CMake, Make, Slurm, Linux sysadmin — cluster environments, reproducible builds, profiling
+MPI, OpenMP, CUDA, CMake, Make, Slurm, Linux sysadmin — cluster environments, reproducible builds, profiling
 
 **Visualization & Analysis**  
 ROOT, SciPlot, R, MATLAB, matplotlib — from papers to quick explorations
 
 **Curiosities & side**  
-GTK/Qt (desktop GUI), npm/TypeScript (web tooling), Hyprland/Wayland (window manager), LaTeX (documentation)
+GTK/Qt (desktop GUI), npm/TypeScript (web tooling), Hyprland/Wayland (window manager), LaTeX (documentation), Belief propagation / cavity method
+
+---
+
+## Research Interests
+
+**Disordered Systems & Statistical Physics**  
+Spin glass theory, RSB (replica symmetry breaking — Mézard/Parisi/Virasoro framework, 1RSB/Full RSB)  
+Random lasers / photon glasses — 2+4 p-spin Gaussian models, parallel tempering simulations  
+Key references: Leuzzi et al. 2009; Antenucci/Conti/Crisanti/Leuzzi 2015; Marruzzo et al. 2018
+
+**Chaotic & Nonlinear Dynamics**  
+Lorenz attractors, chaotic systems
+
+**Field Theory**  
+Quantum field theory, statistical field theory
+
+**Optimization & Algorithms**  
+Stochastic optimization, MILP  
+Metaheuristics: genetic algorithms, simulated annealing, parallel tempering  
+Gradient-based: gradient descent (all variants), molecular dynamics
+
+**Graph Problems & Inference**  
+Belief propagation, Bethe approximation / cavity method
+
+**Applications**  
+Vehicle routing & logistics (PhD focus)
 
 ---
 
