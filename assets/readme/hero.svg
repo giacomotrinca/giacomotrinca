@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="360" viewBox="0 0 1200 360"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Giacomo Trinca Cintioli — computational physicist and PhD researcher</title>
+  <desc id="desc">A dark title card with the name Giacomo Trinca Cintioli, his role at Sapienza University of Rome, and three schematic research themes: disordered systems, stochastic optimization, and vehicle routing.</desc>
+
+  <defs>
+    <clipPath id="panel-clip">
+      <rect x="720" y="44" width="424" height="272" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="360" rx="24" fill="#0B0E12"/>
+
+  <!-- Left: identity -->
+  <g id="identity">
+    <rect x="56" y="58" width="40" height="3" rx="1.5" fill="#6EE7B7"/>
+
+    <text x="56" y="92"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace"
+          font-size="17" font-weight="600" letter-spacing="2.4" fill="#6EE7B7">COMPUTATIONAL PHYSICS · HPC · OPTIMIZATION</text>
+
+    <text x="56" y="152"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Arial, sans-serif"
+          font-size="48" font-weight="700" letter-spacing="-0.8" fill="#F4F6F8">Giacomo Trinca Cintioli</text>
+
+    <text x="56" y="190"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Arial, sans-serif"
+          font-size="22" font-weight="500" fill="#C9D0D6">PhD researcher at Sapienza University of Rome.</text>
+
+    <text x="56" y="230"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Arial, sans-serif"
+          font-size="20" fill="#98A2AD">I model disordered systems and large-scale stochastic</text>
+    <text x="56" y="258"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Arial, sans-serif"
+          font-size="20" fill="#98A2AD">optimization — then write the code that runs on HPC clusters.</text>
+
+    <text x="56" y="306"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace"
+          font-size="17" fill="#8C97A3">SAPIENZA UNIVERSITY OF ROME  ·  PHD 2024–</text>
+
+    <text x="56" y="332"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace"
+          font-size="17" fill="#6B7683">C / C++ · PYTHON · FORTRAN · CUDA · MPI</text>
+  </g>
+
+  <!-- Divider -->
+  <line x1="700" y1="60" x2="700" y2="300" stroke="#1E252D" stroke-width="1"/>
+
+  <!-- Right: research themes -->
+  <g id="research-themes">
+    <rect x="720" y="44" width="424" height="272" rx="18" fill="#11161C" stroke="#232B34"/>
+
+    <text x="744" y="78"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace"
+          font-size="15" font-weight="600" letter-spacing="2.2" fill="#6B7683">RESEARCH THEMES</text>
+
+    <g clip-path="url(#panel-clip)">
+      <!-- Row 1: disordered systems -->
+      <g id="theme-disordered">
+        <g fill="#39434E">
+          <circle cx="750" cy="108" r="3.2"/><circle cx="764" cy="108" r="3.2"/><circle cx="778" cy="108" r="3.2"/><circle cx="792" cy="108" r="3.2"/><circle cx="806" cy="108" r="3.2"/><circle cx="820" cy="108" r="3.2"/><circle cx="834" cy="108" r="3.2"/>
+          <circle cx="750" cy="122" r="3.2"/><circle cx="764" cy="122" r="3.2"/><circle cx="778" cy="122" r="3.2"/><circle cx="792" cy="122" r="3.2"/><circle cx="806" cy="122" r="3.2"/><circle cx="820" cy="122" r="3.2"/><circle cx="834" cy="122" r="3.2"/>
+          <circle cx="750" cy="136" r="3.2"/><circle cx="764" cy="136" r="3.2"/><circle cx="778" cy="136" r="3.2"/><circle cx="792" cy="136" r="3.2"/><circle cx="806" cy="136" r="3.2"/><circle cx="820" cy="136" r="3.2"/><circle cx="834" cy="136" r="3.2"/>
+          <circle cx="750" cy="150" r="3.2"/><circle cx="764" cy="150" r="3.2"/><circle cx="778" cy="150" r="3.2"/><circle cx="792" cy="150" r="3.2"/><circle cx="806" cy="150" r="3.2"/><circle cx="820" cy="150" r="3.2"/><circle cx="834" cy="150" r="3.2"/>
+        </g>
+        <g fill="#6EE7B7">
+          <circle cx="778" cy="122" r="3.2"/><circle cx="792" cy="136" r="3.2"/><circle cx="806" cy="122" r="3.2"/><circle cx="764" cy="150" r="3.2"/>
+        </g>
+        <g fill="#D8DEE4">
+          <circle cx="806" cy="136" r="3.2"/><circle cx="820" cy="108" r="3.2"/><circle cx="792" cy="108" r="3.2"/>
+        </g>
+
+        <text x="864" y="121"
+              font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Arial, sans-serif"
+              font-size="20" font-weight="600" fill="#E8ECEF">Disordered systems</text>
+        <text x="864" y="145"
+              font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Arial, sans-serif"
+              font-size="18" fill="#8C97A3">spin glasses · Monte Carlo</text>
+      </g>
+
+      <!-- Row 2: optimization -->
+      <g id="theme-optimization">
+        <line x1="744" y1="192" x2="844" y2="192" stroke="#2A333D" stroke-dasharray="3 4"/>
+        <path d="M 744 176 C 756 160 768 158 780 178 C 790 194 800 198 810 186 C 818 177 826 170 834 177 C 838 180 842 183 844 185"
+              fill="none" stroke="#6EE7B7" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="810" cy="186" r="4.5" fill="#6EE7B7"/>
+        <circle cx="810" cy="186" r="8" fill="none" stroke="#6EE7B7" stroke-opacity="0.35" stroke-width="1.5"/>
+
+        <text x="864" y="189"
+              font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Arial, sans-serif"
+              font-size="20" font-weight="600" fill="#E8ECEF">Stochastic optimization</text>
+        <text x="864" y="213"
+              font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Arial, sans-serif"
+              font-size="18" fill="#8C97A3">landscapes · metaheuristics</text>
+      </g>
+
+      <!-- Row 3: routing -->
+      <g id="theme-routing">
+        <g stroke="#2F3944" stroke-width="1.8">
+          <line x1="750" y1="252" x2="778" y2="236"/>
+          <line x1="778" y1="236" x2="800" y2="258"/>
+          <line x1="800" y1="258" x2="826" y2="240"/>
+          <line x1="826" y1="240" x2="844" y2="250"/>
+          <line x1="750" y1="252" x2="800" y2="258"/>
+          <line x1="778" y1="236" x2="826" y2="240"/>
+        </g>
+        <path d="M 750 252 L 778 236 L 800 258 L 826 240 L 844 250"
+              fill="none" stroke="#7DD3FC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="750" cy="252" r="5" fill="#0B0E12" stroke="#7DD3FC" stroke-width="2.5"/>
+        <circle cx="778" cy="236" r="4" fill="#7DD3FC"/>
+        <circle cx="800" cy="258" r="4" fill="#7DD3FC"/>
+        <circle cx="826" cy="240" r="4" fill="#7DD3FC"/>
+        <rect x="840" y="246" width="8" height="8" rx="1.5" fill="#7DD3FC"/>
+
+        <text x="864" y="257"
+              font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Arial, sans-serif"
+              font-size="20" font-weight="600" fill="#E8ECEF">Vehicle routing</text>
+        <text x="864" y="281"
+              font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Arial, sans-serif"
+              font-size="18" fill="#8C97A3">uncertainty · large scale</text>
+      </g>
+    </g>
+  </g>
+</svg>
