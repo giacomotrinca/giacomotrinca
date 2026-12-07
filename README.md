@@ -11,15 +11,17 @@ I work at the intersection of statistical physics, high-performance computing, a
 
 ## Selected work
 
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| [HPC](https://github.com/giacomotrinca/HPC) | Cluster-management notes and Linux/sysadmin basics for running simulations on shared machines. | Bash · Linux · Slurm |
-| [plotSyde](https://github.com/giacomotrinca/plotSyde) | Publication-focused plotting for scientific data. | Python · matplotlib |
-| [Waybar-Config](https://github.com/giacomotrinca/Waybar-Config) | Standalone, modular Waybar configuration for a Hyprland desktop. | JSONC · CSS · Bash |
-| [RPGSheetGenerator](https://github.com/giacomotrinca/RPGSheetGenerator) | Character-sheet generator for tabletop RPGs. | Python · LaTeX |
-| [MagicDatabase](https://github.com/giacomotrinca/MagicDatabase) | Searchable Magic: The Gathering card database. | Python · SQLite |
+<a href="https://github.com/giacomotrinca/rfim-wallpaper">
+  <img src="./assets/readme/rfim-showcase.webp" width="100%" alt="Three RFIM wallpaper outputs: orange thermal domain walls, lime cloud domains, and cyan asymmetric islands">
+</a>
 
-More experiments in the [repository list](https://github.com/giacomotrinca?tab=repositories).
+[**rfim-wallpaper**](https://github.com/giacomotrinca/rfim-wallpaper) — GPU-accelerated Random Field Ising Model that turns quenched disorder, Barkhausen avalanches, and critical phenomena into fractal desktop wallpapers. One spin per pixel, up to 4K.
+
+Two dynamics — finite-temperature Metropolis Monte Carlo and T = 0 avalanche ramps — 14 color themes, and reproducible seeds. Pure PyTorch/CUDA pipeline.
+
+`Python` · `PyTorch` · `CUDA` · `statistical mechanics` · `MIT`
+
+Other projects are private while they're in progress.
 
 ## Research
 
@@ -41,6 +43,7 @@ I take a real-world problem → model its dynamics → write code that solves th
 **Languages** — C · C++ · Python · Fortran  
 **HPC** — MPI · OpenMP · CUDA · Slurm · CMake · Make · Linux  
 **Analysis** — ROOT · matplotlib · R · MATLAB · SciPlot  
+**ML & numerics** — PyTorch · JAX  
 **Also** — LaTeX · GTK/Qt · TypeScript/npm · Hyprland/Wayland
 
 ## Now
