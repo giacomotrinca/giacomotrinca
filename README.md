@@ -9,7 +9,7 @@
 
 I work at the intersection of statistical physics, high-performance computing, and optimization. My PhD, at Sapienza University of Rome, is in statistical physics and mathematical physics; my current research covers vehicle routing under uncertainty and large-scale stochastic optimization. My background is in Monte Carlo simulations, molecular dynamics, and scientific software that runs on clusters.
 
-## Selected work
+## Works
 
 <a href="https://github.com/giacomotrinca/isinglass">
   <img src="./assets/readme/isinglass-showcase.webp" width="100%" alt="Three Isinglass wallpapers: ember domain walls, violet critical Ising walls, and blue spin-glass walls">
@@ -20,6 +20,16 @@ I work at the intersection of statistical physics, high-performance computing, a
 Three regimes share one pipeline: finite-temperature Metropolis, T = 0 field ramps, and Edwards–Anderson bonds, with seven presets, 18 color themes, and reproducible seeds.
 
 `Python` · `PyTorch` · `CUDA` · `statistical mechanics` · `MIT`
+
+<a href="https://github.com/giacomotrinca/neo">
+  <img src="./assets/readme/neo-hero.svg" width="100%" alt="NEO, a status bar and control center for Hyprland">
+</a>
+
+[**NEO**](https://github.com/giacomotrinca/neo) is a Hyprland status bar and control center built in QML with Quickshell. Workspaces, clock, tray, media and system status live in the bar; quick apps, switches, battery health and performance meters live in the control center.
+
+The bar is three flat pills, the palette comes from one TOML file that also themes the rest of the desktop, and the interface follows the system locale in English or Italian.
+
+`QML` · `Quickshell` · `Hyprland` · `MIT`
 
 Other projects are private while they're in progress.
 
