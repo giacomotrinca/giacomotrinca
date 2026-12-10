@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://github.com/giacomotrinca"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-giacomotrinca-181717?logo=github&logoColor=white"></a>
   <a href="mailto:giacomo.trincacintioli@uniroma1.it"><img alt="Email" src="https://img.shields.io/badge/Email-giacomo.trincacintioli%40uniroma1.it-D14836?logo=gmail&logoColor=white"></a>
+  <a href="https://github.com/giacomotrinca/Curriculum"><img alt="Curriculum vitae" src="https://img.shields.io/badge/CV-academic%20%26%20industry-008080?logo=latex&logoColor=white"></a>
 </p>
 
 I work at the intersection of statistical physics, high-performance computing, and optimization. My PhD, at Sapienza University of Rome, is in statistical physics and mathematical physics; my current research covers vehicle routing under uncertainty and large-scale stochastic optimization. My background is in Monte Carlo simulations, molecular dynamics, and scientific software that runs on clusters.
@@ -68,4 +69,5 @@ I start from a real-world problem, model its dynamics, and write the code that s
 Open to collaborations on disordered systems, vehicle routing, HPC, and scientific software. Dotfiles arguments welcome.
 
 - GitHub: [github.com/giacomotrinca](https://github.com/giacomotrinca)
+- CV: [github.com/giacomotrinca/Curriculum](https://github.com/giacomotrinca/Curriculum) — academic CV and one-page industry resume
 - Email: [giacomo.trincacintioli@uniroma1.it](mailto:giacomo.trincacintioli@uniroma1.it)
