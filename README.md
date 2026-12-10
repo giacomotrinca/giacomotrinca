@@ -36,36 +36,36 @@ Other projects are private while they're in progress.
 ## Research
 
 **Disordered systems & inference**  
-Spin glasses and replica symmetry breaking (1RSB and full RSB); random lasers and photon glasses, including their glassy phase; belief propagation and the cavity method. Recent work: large-scale 2+4 p-spin random-laser simulations with parallel tempering, real replicas and finite-size scaling, plus GPU graph coloring on the sparse interaction network.
+My research centers on spin glasses and replica symmetry breaking, from 1RSB to full RSB, and on random lasers and photon glasses, where the same glassy physics appears in a photonic setting. Belief propagation and the cavity method are the tools I use for both. Recently I have run large 2+4 p-spin random-laser simulations with parallel tempering, real replicas and finite-size scaling, using GPU graph coloring on the sparse interaction network.
 
 **Optimization & routing**  
-My PhD thesis, *A Parallel Tempering Monte Carlo approach to Solve the Vehicle Routing Problem*, studies an open vehicle routing problem with time windows and compulsory nodes (OVRPTWCN) built from real-world LNG port data. The solver moves directly on routes and is benchmarked against an exact MILP (Gurobi) from 20 to 500 calls; at 500 calls it reaches a cost within about 4% of the certified optimum in roughly one sixtieth of the exact solver's time. The same simulations sample the ensemble of near-optimal plans, not just the best route. Broader work covers large-scale stochastic optimization, MILP, and metaheuristics.
+My PhD thesis, *A Parallel Tempering Monte Carlo approach to Solve the Vehicle Routing Problem*, studies an open vehicle routing problem with time windows and compulsory nodes (OVRPTWCN), on instances built from real-world LNG port data. The solver moves directly on routes and checks each proposal against the time windows; I benchmark it against an exact MILP (Gurobi) from 20 to 500 calls. At 500 calls it comes within about 4% of the certified optimum in roughly one sixtieth of the time the exact solver needs to prove its answer, and the same runs describe the ensemble of near-optimal plans, not only the best route. My broader interests are large-scale stochastic optimization, MILP and metaheuristics.
 
 **Scientific computing**  
-Monte Carlo, molecular dynamics, and custom HPC pipelines in C/C++/CUDA and Python, with attention to profiling, reproducibility, and builds that survive a cluster.
+Most of this work becomes code: Monte Carlo and molecular dynamics, custom HPC pipelines in C/C++/CUDA and Python, profiling, reproducibility, and builds that survive a cluster.
 
 ## How I work
 
-I take a real-world problem → model its dynamics → write code that solves those dynamics. The code should be readable first, reproducible second, and fast third.
+I start from a real-world problem, model its dynamics, and write the code that solves it. Readable first, reproducible second, fast third.
 
 ## Toolbox
 
 **Languages** — C · C++ · Python · Fortran  
 **HPC** — MPI · OpenMP · CUDA · Slurm · CMake · Make · Linux  
-**Analysis** — ROOT · matplotlib · R · MATLAB · SciPlot  
+**Analysis & plotting** — ROOT · matplotlib · R · MATLAB · SciPlot  
 **ML & numerics** — PyTorch · JAX  
-**Also** — LaTeX · GTK/Qt · TypeScript/npm · Hyprland/Wayland
+**Desktop & docs** — LaTeX · GTK/Qt · TypeScript/npm · Hyprland/Wayland
 
 ## Now
 
-- PhD in statistical physics and mathematical physics (Sapienza, 2024–)
+- PhD in statistical physics and mathematical physics, Sapienza University of Rome (2024–)
+- Writing up my thesis on parallel tempering for vehicle routing
 - Exploring JAX for automatic differentiation in HPC
-- Maintaining my Hyprland/Waybar dotfiles
-- Reading about physics-informed hybrid metaheuristics
+- Maintaining NEO and my Hyprland/Waybar setup
 
 ## Contact
 
-Open to collaborations on VRP, HPC, and scientific software, or a good dotfiles argument.
+Open to collaborations on disordered systems, vehicle routing, HPC, and scientific software. Dotfiles arguments welcome.
 
 - GitHub: [github.com/giacomotrinca](https://github.com/giacomotrinca)
 - Email: [giacomo.trincacintioli@uniroma1.it](mailto:giacomo.trincacintioli@uniroma1.it)
