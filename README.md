@@ -36,10 +36,10 @@ Other projects are private while they're in progress.
 ## Research
 
 **Disordered systems & inference**  
-Spin glasses, replica symmetry breaking (1RSB and full RSB), random lasers and photon glasses; belief propagation and the cavity method. Recent work includes large-scale 2+4 p-spin simulations with parallel tempering on GPU.
+Spin glasses and replica symmetry breaking (1RSB and full RSB); random lasers and photon glasses, including their glassy phase; belief propagation and the cavity method. Recent work: large-scale 2+4 p-spin random-laser simulations with parallel tempering, real replicas and finite-size scaling, plus GPU graph coloring on the sparse interaction network.
 
 **Optimization & routing**  
-Vehicle routing under uncertainty, large-scale stochastic optimization, MILP, and metaheuristics such as genetic algorithms, simulated annealing, and parallel tempering.
+My PhD thesis, *A Parallel Tempering Monte Carlo approach to Solve the Vehicle Routing Problem*, studies an open vehicle routing problem with time windows and compulsory nodes (OVRPTWCN) built from real-world LNG port data. The solver moves directly on routes and is benchmarked against an exact MILP (Gurobi) from 20 to 500 calls; at 500 calls it reaches a cost within about 4% of the certified optimum in roughly one sixtieth of the exact solver's time. The same simulations sample the ensemble of near-optimal plans, not just the best route. Broader work covers large-scale stochastic optimization, MILP, and metaheuristics.
 
 **Scientific computing**  
 Monte Carlo, molecular dynamics, and custom HPC pipelines in C/C++/CUDA and Python, with attention to profiling, reproducibility, and builds that survive a cluster.
