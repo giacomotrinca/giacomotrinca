@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="Giacomo Trinca Cintioli — PhD researcher at Sapienza University of Rome, working on computational physics, HPC, and stochastic optimization">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Giacomo Trinca Cintioli — PhD researcher in statistical physics and mathematical physics at Sapienza University of Rome, working on HPC and stochastic optimization">
 </p>
 
 <p align="center">
@@ -7,17 +7,17 @@
   <a href="mailto:giacomo.trincacintioli@uniroma1.it"><img alt="Email" src="https://img.shields.io/badge/Email-giacomo.trincacintioli%40uniroma1.it-D14836?logo=gmail&logoColor=white"></a>
 </p>
 
-I work at the intersection of statistical physics, high-performance computing, and optimization. My PhD focuses on vehicle routing under uncertainty and large-scale stochastic optimization; my background is in Monte Carlo simulations, molecular dynamics, and scientific software that runs on clusters.
+I work at the intersection of statistical physics, high-performance computing, and optimization. My PhD, at Sapienza University of Rome, is in statistical physics and mathematical physics; my current research covers vehicle routing under uncertainty and large-scale stochastic optimization. My background is in Monte Carlo simulations, molecular dynamics, and scientific software that runs on clusters.
 
 ## Selected work
 
-<a href="https://github.com/giacomotrinca/rfim-wallpaper">
-  <img src="./assets/readme/rfim-showcase.webp" width="100%" alt="Three RFIM wallpaper outputs: orange thermal domain walls, lime cloud domains, and cyan asymmetric islands">
+<a href="https://github.com/giacomotrinca/isinglass">
+  <img src="./assets/readme/isinglass-showcase.webp" width="100%" alt="Three Isinglass wallpapers: ember domain walls, violet critical Ising walls, and blue spin-glass walls">
 </a>
 
-[**rfim-wallpaper**](https://github.com/giacomotrinca/rfim-wallpaper) — GPU-accelerated Random Field Ising Model that turns quenched disorder, Barkhausen avalanches, and critical phenomena into fractal desktop wallpapers. One spin per pixel, up to 4K.
+[**Isinglass**](https://github.com/giacomotrinca/isinglass) is a GPU Random Field Ising Model that writes 4K wallpapers. One spin per simulated pixel, rendered as light through glass: domain walls, Barkhausen avalanches, and spin-glass textures come from the Monte Carlo state, not from a tiled texture.
 
-Two dynamics — finite-temperature Metropolis Monte Carlo and T = 0 avalanche ramps — 14 color themes, and reproducible seeds. Pure PyTorch/CUDA pipeline.
+Three regimes share one pipeline: finite-temperature Metropolis, T = 0 field ramps, and Edwards–Anderson bonds, with seven presets, 18 color themes, and reproducible seeds.
 
 `Python` · `PyTorch` · `CUDA` · `statistical mechanics` · `MIT`
 
@@ -32,7 +32,7 @@ Spin glasses, replica symmetry breaking (1RSB and full RSB), random lasers and p
 Vehicle routing under uncertainty, large-scale stochastic optimization, MILP, and metaheuristics such as genetic algorithms, simulated annealing, and parallel tempering.
 
 **Scientific computing**  
-Monte Carlo, molecular dynamics, and custom HPC pipelines in C/C++/CUDA and Python — with attention to profiling, reproducibility, and builds that survive a cluster.
+Monte Carlo, molecular dynamics, and custom HPC pipelines in C/C++/CUDA and Python, with attention to profiling, reproducibility, and builds that survive a cluster.
 
 ## How I work
 
@@ -48,14 +48,14 @@ I take a real-world problem → model its dynamics → write code that solves th
 
 ## Now
 
-- PhD in vehicle routing and large-scale stochastic optimization (Sapienza, 2024–)
+- PhD in statistical physics and mathematical physics (Sapienza, 2024–)
 - Exploring JAX for automatic differentiation in HPC
 - Maintaining my Hyprland/Waybar dotfiles
 - Reading about physics-informed hybrid metaheuristics
 
 ## Contact
 
-Open to collaborations on VRP, HPC, and scientific software — or a good dotfiles argument.
+Open to collaborations on VRP, HPC, and scientific software, or a good dotfiles argument.
 
 - GitHub: [github.com/giacomotrinca](https://github.com/giacomotrinca)
 - Email: [giacomo.trincacintioli@uniroma1.it](mailto:giacomo.trincacintioli@uniroma1.it)

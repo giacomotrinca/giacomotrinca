@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg"
      width="1200" height="360" viewBox="0 0 1200 360"
      role="img" aria-labelledby="title desc">
-  <title id="title">Giacomo Trinca Cintioli — computational physicist and PhD researcher</title>
+  <title id="title">Giacomo Trinca Cintioli — PhD researcher in statistical physics and mathematical physics</title>
   <desc id="desc">A dark title card with the name Giacomo Trinca Cintioli, his role at Sapienza University of Rome, and three schematic research themes: disordered systems, stochastic optimization, and vehicle routing.</desc>
 
   <defs>
@@ -16,32 +16,32 @@
   <g id="identity">
     <rect x="56" y="58" width="40" height="3" rx="1.5" fill="#6EE7B7"/>
 
-    <text x="56" y="92"
-          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace"
-          font-size="17" font-weight="600" letter-spacing="2.4" fill="#6EE7B7">COMPUTATIONAL PHYSICS · HPC · OPTIMIZATION</text>
-
-    <text x="56" y="152"
+    <text x="56" y="122"
           font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Arial, sans-serif"
-          font-size="48" font-weight="700" letter-spacing="-0.8" fill="#F4F6F8">Giacomo Trinca Cintioli</text>
+          font-size="48" font-weight="600" letter-spacing="-0.6" fill="#F4F6F8">Giacomo Trinca Cintioli</text>
 
-    <text x="56" y="190"
+    <text x="56" y="160"
           font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Arial, sans-serif"
           font-size="22" font-weight="500" fill="#C9D0D6">PhD researcher at Sapienza University of Rome.</text>
 
-    <text x="56" y="230"
+    <text x="56" y="192"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Arial, sans-serif"
+          font-size="18" fill="#8C97A3">Statistical physics and mathematical physics</text>
+
+    <text x="56" y="232"
           font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Arial, sans-serif"
           font-size="20" fill="#98A2AD">I model disordered systems and large-scale stochastic</text>
-    <text x="56" y="258"
+    <text x="56" y="260"
           font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Arial, sans-serif"
           font-size="20" fill="#98A2AD">optimization — then write the code that runs on HPC clusters.</text>
 
     <text x="56" y="306"
           font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace"
-          font-size="17" fill="#8C97A3">SAPIENZA UNIVERSITY OF ROME  ·  PHD 2024–</text>
+          font-size="16" fill="#8C97A3">Rome · PhD 2024–</text>
 
     <text x="56" y="332"
           font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace"
-          font-size="17" fill="#6B7683">C / C++ · PYTHON · FORTRAN · CUDA · MPI</text>
+          font-size="16" fill="#7B8694">C / C++ · Python · Fortran · CUDA · MPI</text>
   </g>
 
   <!-- Divider -->
@@ -52,8 +52,8 @@
     <rect x="720" y="44" width="424" height="272" rx="18" fill="#11161C" stroke="#232B34"/>
 
     <text x="744" y="78"
-          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace"
-          font-size="15" font-weight="600" letter-spacing="2.2" fill="#6B7683">RESEARCH THEMES</text>
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Arial, sans-serif"
+          font-size="15" font-weight="500" fill="#8C97A3">Research themes</text>
 
     <g clip-path="url(#panel-clip)">
       <!-- Row 1: disordered systems -->
@@ -106,12 +106,12 @@
           <line x1="778" y1="236" x2="826" y2="240"/>
         </g>
         <path d="M 750 252 L 778 236 L 800 258 L 826 240 L 844 250"
-              fill="none" stroke="#7DD3FC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="750" cy="252" r="5" fill="#0B0E12" stroke="#7DD3FC" stroke-width="2.5"/>
-        <circle cx="778" cy="236" r="4" fill="#7DD3FC"/>
-        <circle cx="800" cy="258" r="4" fill="#7DD3FC"/>
-        <circle cx="826" cy="240" r="4" fill="#7DD3FC"/>
-        <rect x="840" y="246" width="8" height="8" rx="1.5" fill="#7DD3FC"/>
+              fill="none" stroke="#6EE7B7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="750" cy="252" r="5" fill="#0B0E12" stroke="#6EE7B7" stroke-width="2.5"/>
+        <circle cx="778" cy="236" r="4" fill="#6EE7B7"/>
+        <circle cx="800" cy="258" r="4" fill="#6EE7B7"/>
+        <circle cx="826" cy="240" r="4" fill="#6EE7B7"/>
+        <rect x="840" y="246" width="8" height="8" rx="1.5" fill="#6EE7B7"/>
 
         <text x="864" y="257"
               font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Arial, sans-serif"
