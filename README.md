@@ -1,14 +1,17 @@
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="Giacomo Trinca Cintioli — PhD researcher in statistical physics and mathematical physics at Sapienza University of Rome, working on HPC and stochastic optimization">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Giacomo Trinca Cintioli, PhD researcher in statistical physics and mathematical physics at Sapienza University of Rome">
 </p>
 
 <p align="center">
-  <a href="https://github.com/giacomotrinca"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-giacomotrinca-181717?logo=github&logoColor=white"></a>
   <a href="mailto:giacomo.trincacintioli@uniroma1.it"><img alt="Email" src="https://img.shields.io/badge/Email-giacomo.trincacintioli%40uniroma1.it-D14836?logo=gmail&logoColor=white"></a>
-  <a href="https://github.com/giacomotrinca/Curriculum"><img alt="Curriculum vitae" src="https://img.shields.io/badge/CV-academic%20%26%20industry-008080?logo=latex&logoColor=white"></a>
+  <a href="https://github.com/giacomotrinca/Curriculum/blob/master/dist/cv-academic.pdf"><img alt="Academic CV (PDF)" src="https://img.shields.io/badge/CV-academic-008080?logo=latex&logoColor=white"></a>
+  <a href="https://github.com/giacomotrinca/Curriculum/blob/master/dist/cv-industry.pdf"><img alt="Industry resume (PDF)" src="https://img.shields.io/badge/CV-industry-008080?logo=latex&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/giacomo-trinca-cintioli-891a12135"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-profile-0A66C2"></a>
 </p>
 
-I work at the intersection of statistical physics, high-performance computing, and optimization. My PhD, at Sapienza University of Rome, is in statistical physics and mathematical physics; my current research covers vehicle routing under uncertainty and large-scale stochastic optimization. My background is in Monte Carlo simulations, molecular dynamics, and scientific software that runs on clusters.
+Hi, I'm Giacomo, a physicist in Rome. I'm finishing a PhD at Sapienza, where I take methods built for disordered magnets and use them on vehicle routing: which ship goes where, in what order, and within which time window.
+
+Most of my days go into Monte Carlo code, in C++ and CUDA when it has to be fast and in Python for the rest. When I'm not simulating spins for research, I turn them into wallpapers, or rebuild my desktop.
 
 ## Works
 
@@ -16,58 +19,57 @@ I work at the intersection of statistical physics, high-performance computing, a
   <img src="./assets/readme/isinglass-showcase.webp" width="100%" alt="Three Isinglass wallpapers: ember domain walls, violet critical Ising walls, and blue spin-glass walls">
 </a>
 
-[**Isinglass**](https://github.com/giacomotrinca/isinglass) is a GPU Random Field Ising Model that writes 4K wallpapers. One spin per simulated pixel, rendered as light through glass: domain walls, Barkhausen avalanches, and spin-glass textures come from the Monte Carlo state, not from a tiled texture.
+### [Isinglass](https://github.com/giacomotrinca/isinglass)
 
-Three regimes share one pipeline: finite-temperature Metropolis, T = 0 field ramps, and Edwards–Anderson bonds, with seven presets, 18 color themes, and reproducible seeds.
+Wallpapers made by a physics simulation. Isinglass runs a Random Field Ising Model on the GPU and renders the result as light through glass, so the domain walls, avalanches and spin-glass textures you see are the actual Monte Carlo state.
 
-`Python` · `PyTorch` · `CUDA` · `statistical mechanics` · `MIT`
+It comes with seven presets and 18 color themes, and goes up to 4K. A 720p frame takes about a second on an RTX 3060. It also runs on a CPU, if you're patient.
+
+`Python` · `PyTorch` · `CUDA` · `MIT`
 
 <a href="https://github.com/giacomotrinca/neo">
-  <img src="./assets/readme/neo-hero.svg" width="100%" alt="NEO, a status bar and control center for Hyprland">
+  <img src="./assets/readme/neo-showcase.webp" width="100%" alt="Screenshots of NEO: the Controls and System tabs of the control center, the calendar with the weather, and the power menu">
 </a>
 
-[**NEO**](https://github.com/giacomotrinca/neo) is a Hyprland status bar and control center built in QML with Quickshell. Workspaces, clock, tray, media and system status live in the bar; quick apps, switches, battery health and performance meters live in the control center.
+### [NEO](https://github.com/giacomotrinca/neo)
 
-The bar is three flat pills, the palette comes from one TOML file that also themes the rest of the desktop, and the interface follows the system locale in English or Italian.
+The desktop shell I run on my laptop: a status bar and control center for Hyprland, redesigned in December 2026. The bar is three capsules, with workspaces, clock and status. The control center has tabs for controls, media, system and notifications, and Wi-Fi, Bluetooth, calendar and power get their own panels.
+
+All the colors come from one TOML file, which also themes Hyprland, the terminal, fish and KDE apps. The interface is in English or Italian, depending on your locale, and works from the keyboard too.
 
 `QML` · `Quickshell` · `Hyprland` · `MIT`
 
-Other projects are private while they're in progress.
+My other projects are private while I work on them.
 
 ## Research
 
-**Disordered systems & inference**  
-My research centers on spin glasses and replica symmetry breaking, from 1RSB to full RSB, and on random lasers and photon glasses, where the same glassy physics appears in a photonic setting. Belief propagation and the cavity method are the tools I use for both. Recently I have run large 2+4 p-spin random-laser simulations with parallel tempering, real replicas and finite-size scaling, using GPU graph coloring on the sparse interaction network.
+**Vehicle routing as a physics problem**  
+My PhD thesis is *A Parallel Tempering Monte Carlo approach to Solve the Vehicle Routing Problem*, supervised by Federico Ricci-Tersenghi. I work on an open routing problem with time windows and compulsory stops, on instances built from real LNG port data, and I want to know what makes an instance hard beyond its size.
 
-**Optimization & routing**  
-My PhD thesis, *A Parallel Tempering Monte Carlo approach to Solve the Vehicle Routing Problem*, studies an open vehicle routing problem with time windows and compulsory nodes (OVRPTWCN), on instances built from real-world LNG port data. The solver moves directly on routes and checks each proposal against the time windows; I benchmark it against an exact MILP (Gurobi) from 20 to 500 calls. At 500 calls it comes within about 4% of the certified optimum in roughly one sixtieth of the time the exact solver needs to prove its answer, and the same runs describe the ensemble of near-optimal plans, not only the best route. My broader interests are large-scale stochastic optimization, MILP and metaheuristics.
+The sampler moves directly on routes. I compare it with an exact solver (a MILP in Gurobi) from 20 to 500 port calls. At 500 calls it gets within about 4% of the certified optimum, in roughly one sixtieth of the time the exact solver needs to prove its answer. The same runs also show what the other near-optimal plans look like, which helps when the best one falls through.
 
-**Scientific computing**  
-Most of this work becomes code: Monte Carlo and molecular dynamics, custom HPC pipelines in C/C++/CUDA and Python, profiling, reproducibility, and builds that survive a cluster.
+**Spin glasses and random lasers**  
+This is where I come from. In a random laser, light modes interact through disorder much like spins in a glass, so the same tools apply: replica symmetry breaking, the cavity method, belief propagation. I started with CUDA simulations for my master's thesis. More recently I have run large 2+4 p-spin simulations with parallel tempering, using graph coloring to update the sparse interaction network on the GPU.
 
-## How I work
-
-I start from a real-world problem, model its dynamics, and write the code that solves it. Readable first, reproducible second, fast third.
+**Before the PhD**  
+I spent a year at CNR-Nanotec in Lecce (2022–2023) writing research software for LifeWatch, a European infrastructure for biodiversity and ecosystem research. Earlier, in a nanophotonics lab at Sapienza, I measured single-photon sources and did the Bayesian statistics on the photon counts.
 
 ## Toolbox
 
-**Languages** — C · C++ · Python · Fortran  
-**HPC** — MPI · OpenMP · CUDA · Slurm · CMake · Make · Linux  
-**Analysis & plotting** — ROOT · matplotlib · R · MATLAB · SciPlot  
-**ML & numerics** — PyTorch · JAX  
-**Desktop & docs** — LaTeX · GTK/Qt · TypeScript/npm · Hyprland/Wayland
+**Languages:** C, C++, Python, Fortran, Bash, QML  
+**HPC:** CUDA, MPI, OpenMP, Slurm, CMake, Make  
+**Numerics and ML:** PyTorch, JAX, Gurobi  
+**Analysis and plotting:** R, MATLAB, Mathematica, ROOT, matplotlib, SciPlot  
+**Desktop and docs:** Linux, Hyprland/Wayland, GTK/Qt, TypeScript, LaTeX
 
 ## Now
 
-- PhD in statistical physics and mathematical physics, Sapienza University of Rome (2024–)
-- Writing up my thesis on parallel tempering for vehicle routing
-- Exploring JAX for automatic differentiation in HPC
-- Maintaining NEO and my Hyprland/Waybar setup
+- Writing up the thesis
+- Trying out JAX for automatic differentiation on HPC code
+- Polishing NEO after the redesign
 
-## Contact
+## Get in touch
 
-Open to collaborations on disordered systems, vehicle routing, HPC, and scientific software. Dotfiles arguments welcome.
+Write to me at [giacomo.trincacintioli@uniroma1.it](mailto:giacomo.trincacintioli@uniroma1.it) about disordered systems, routing problems or scientific code, in Italian or English. For bugs and ideas, open an issue on [Isinglass](https://github.com/giacomotrinca/isinglass/issues) or [NEO](https://github.com/giacomotrinca/neo/issues).
 
-- GitHub: [github.com/giacomotrinca](https://github.com/giacomotrinca)
-- CV: [github.com/giacomotrinca/Curriculum](https://github.com/giacomotrinca/Curriculum) — academic CV and one-page industry resume
-- Email: [giacomo.trincacintioli@uniroma1.it](mailto:giacomo.trincacintioli@uniroma1.it)
+Away from the keyboard: guitar and piano, chess, tennis, cycling, and Dungeons & Dragons. Arguments about dotfiles are always welcome.

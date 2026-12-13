@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg"
      width="1200" height="360" viewBox="0 0 1200 360"
      role="img" aria-labelledby="title desc">
-  <title id="title">Giacomo Trinca Cintioli — PhD researcher in statistical physics and mathematical physics</title>
+  <title id="title">Giacomo Trinca Cintioli, PhD researcher in statistical physics and mathematical physics</title>
   <desc id="desc">A dark title card with the name Giacomo Trinca Cintioli, his role at Sapienza University of Rome, and three schematic research themes: disordered systems, stochastic optimization, and vehicle routing.</desc>
 
   <defs>
@@ -33,11 +33,11 @@
           font-size="20" fill="#98A2AD">I model disordered systems and large-scale stochastic</text>
     <text x="56" y="260"
           font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Arial, sans-serif"
-          font-size="20" fill="#98A2AD">optimization — then write the code that runs on HPC clusters.</text>
+          font-size="20" fill="#98A2AD">optimization, then write the code that runs on HPC clusters.</text>
 
     <text x="56" y="306"
           font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace"
-          font-size="16" fill="#8C97A3">Rome · PhD 2024–</text>
+          font-size="16" fill="#8C97A3">Rome · PhD since 2023</text>
 
     <text x="56" y="332"
           font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace"
@@ -118,7 +118,7 @@
               font-size="20" font-weight="600" fill="#E8ECEF">Vehicle routing</text>
         <text x="864" y="281"
               font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Arial, sans-serif"
-              font-size="18" fill="#8C97A3">uncertainty · large scale</text>
+              font-size="18" fill="#8C97A3">time windows · hard instances</text>
       </g>
     </g>
   </g>
