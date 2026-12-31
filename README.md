@@ -11,9 +11,23 @@
 
 Hi, I'm Giacomo, a physicist in Rome. I'm finishing a PhD at Sapienza, where I take methods built for disordered magnets and use them on vehicle routing: which ship goes where, in what order, and within which time window.
 
-Most of my days go into Monte Carlo code, in C++ and CUDA when it has to be fast and in Python for the rest. When I'm not simulating spins for research, I turn them into wallpapers, or rebuild my desktop.
+Most of my days go into Monte Carlo code, in C++ and CUDA when it has to be fast and in Python for the rest. When I'm not simulating spins for research, I turn them into wallpapers, rebuild my desktop, or put a new system on my e-ink tablet.
 
 ## Works
+
+<a href="https://github.com/giacomotrinca/boox-aosp">
+  <img src="./assets/readme/boox-aosp-showcase.webp" width="100%" alt="Three pages of the tablet: the home with an Ising model behind the clock, a paper underlined and signed by hand, and a comic strip laid in columns">
+</a>
+
+### [Boox AOSP](https://github.com/giacomotrinca/boox-aosp)
+
+Android 17, built from Google's sources, for an e-ink tablet that left the factory with Android 11. A generic Android image knows nothing about an e-ink panel, so I rebuilt that part: partial updates, the front light, and ink that follows the pen.
+
+The interface is drawn for paper, with lines, whole pages and no animations. Its main app, Carta, keeps notebooks, PDFs, EPUBs and comics together, and can share a PDF with my signature on it. The picture behind the clock is an Ising model, simulated on the tablet.
+
+It runs on one model, the Onyx Boox Max Lumi 2, and it is the system I use on mine.
+
+`Android` · `C++` · `Java` · `Kotlin` · `Apache 2.0`
 
 <a href="https://github.com/giacomotrinca/isinglass">
   <img src="./assets/readme/isinglass-showcase.webp" width="100%" alt="Three Isinglass wallpapers: ember domain walls, violet critical Ising walls, and blue spin-glass walls">
@@ -44,7 +58,7 @@ My other projects are private while I work on them.
 ## Research
 
 **Vehicle routing as a physics problem**  
-My PhD thesis is *A Parallel Tempering Monte Carlo approach to Solve the Vehicle Routing Problem*, supervised by Federico Ricci-Tersenghi. I work on an open routing problem with time windows and compulsory stops, on instances built from real LNG port data, and I want to know what makes an instance hard beyond its size.
+My PhD thesis is *A Parallel Tempering Monte Carlo approach to Solve the Vehicle Routing Problem*, supervised by Federico Ricci-Tersenghi. I work on an open routing problem with time windows and compulsory stops, on instances built from real LNG port data, and I want to know what makes an instance hard, beyond its size.
 
 The sampler moves directly on routes. I compare it with an exact solver (a MILP in Gurobi) from 20 to 500 port calls. At 500 calls it gets within about 4% of the certified optimum, in roughly one sixtieth of the time the exact solver needs to prove its answer. The same runs also show what the other near-optimal plans look like, which helps when the best one falls through.
 
@@ -66,10 +80,11 @@ I spent a year at CNR-Nanotec in Lecce (2022–2023) writing research software f
 
 - Writing up the thesis
 - Trying out JAX for automatic differentiation on HPC code
+- Living with Boox AOSP every day and fixing what gets in the way
 - Polishing NEO after the redesign
 
 ## Get in touch
 
-Write to me at [giacomo.trincacintioli@uniroma1.it](mailto:giacomo.trincacintioli@uniroma1.it) about disordered systems, routing problems or scientific code, in Italian or English. For bugs and ideas, open an issue on [Isinglass](https://github.com/giacomotrinca/isinglass/issues) or [NEO](https://github.com/giacomotrinca/neo/issues).
+Write to me at [giacomo.trincacintioli@uniroma1.it](mailto:giacomo.trincacintioli@uniroma1.it) about disordered systems, routing problems or scientific code, in Italian or English. For bugs and ideas, open an issue on [Boox AOSP](https://github.com/giacomotrinca/boox-aosp/issues), [Isinglass](https://github.com/giacomotrinca/isinglass/issues) or [NEO](https://github.com/giacomotrinca/neo/issues).
 
 Away from the keyboard: guitar and piano, chess, tennis, cycling, and Dungeons & Dragons. Arguments about dotfiles are always welcome.
