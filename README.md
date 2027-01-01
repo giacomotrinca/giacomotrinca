@@ -16,7 +16,7 @@ Most of my days go into Monte Carlo code, in C++ and CUDA when it has to be fast
 ## Works
 
 <a href="https://github.com/giacomotrinca/boox-aosp">
-  <img src="./assets/readme/boox-aosp-showcase.webp" width="100%" alt="Three pages of the tablet: the home with an Ising model behind the clock, a paper underlined and signed by hand, and a comic strip laid in columns">
+  <img src="./assets/readme/boox-aosp-showcase.webp" width="100%" alt="Boox AOSP, Onsager kernel 7.4. Three pages of the tablet: the start, with the word Onsager made of spins, the home with an Ising model behind the clock, and a paper underlined and signed by hand">
 </a>
 
 ### [Boox AOSP](https://github.com/giacomotrinca/boox-aosp)
@@ -24,6 +24,8 @@ Most of my days go into Monte Carlo code, in C++ and CUDA when it has to be fast
 Android 17, built from Google's sources, for an e-ink tablet that left the factory with Android 11. A generic Android image knows nothing about an e-ink panel, so I rebuilt that part: partial updates, the front light, and ink that follows the pen.
 
 The interface is drawn for paper, with lines, whole pages and no animations. Its main app, Carta, keeps notebooks, PDFs, EPUBs and comics together, and can share a PDF with my signature on it. The picture behind the clock is an Ising model, simulated on the tablet.
+
+The next step is Onsager, a Linux 7.4 kernel with my own drivers for the panel, the pen and the battery, in place of the Linux 4.19 of the factory. Android 17 already starts on it. It is under trial, until Wi-Fi, sound and front light work too.
 
 It runs on one model, the Onyx Boox Max Lumi 2, and it is the system I use on mine.
 
